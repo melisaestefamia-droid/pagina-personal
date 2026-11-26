@@ -276,3 +276,47 @@ html {
     background: #ff4fa3;
     transition: 0.3s;
 }
+
+/* PANTALLA DE BIENVENIDA */
+
+#bienvenida {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg, #080808, #241139, #080808);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    z-index: 9999;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+#bienvenida h1 {
+    color: #a66cff;
+    font-size: 45px;
+}
+
+#bienvenida h3 {
+    letter-spacing: 4px;
+}
+
+#bienvenida button {
+    margin-top: 25px;
+    padding: 15px 30px;
+    background: #a66cff;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#bienvenida button:hover {
+    background: #ff4fa3;
+}
