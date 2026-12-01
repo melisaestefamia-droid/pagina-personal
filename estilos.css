@@ -385,4 +385,22 @@ html {
     transform: scale(1.08);
     box-shadow: 0 0 20px #ff4fa3;
 }
+a[href="https://amolinaanahi.github.io/landingcookstries/"] {
+    display: block;
+    width: fit-content;
+    margin: 30px auto;
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #a66cff, #ff4fa3);
+    border-radius: 30px;
+    text-decoration: none;
+    box-shadow: 0 0 20px #a66cff;
+}
 
+a[href="https://amolinaanahi.github.io/landingcookstries/"] button {
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
