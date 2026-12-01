@@ -361,5 +361,28 @@ html {
 #proyectos button:hover {
     background-color: #ff4fa3;
 }
+#proyectos a {
+    display: block;
+    text-align: center;
+    margin: 30px auto;
+}
 
+#proyectos button {
+    background-color: #a66cff;
+    color: white;
+    padding: 16px 35px;
+    border: 2px solid #ffffff;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 15px #a66cff;
+    transition: 0.3s;
+}
+
+#proyectos button:hover {
+    background-color: #ff4fa3;
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #ff4fa3;
+}
 
